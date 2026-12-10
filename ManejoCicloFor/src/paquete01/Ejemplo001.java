@@ -16,14 +16,20 @@ public class Ejemplo001 {
      */
     public static void main(String[] args) {
         String cadenaFinal = "";
-        for (int i = 1; i <= 10; i++) {
+        for (int i = 11; i <= 10; i++) {
             
-            cadenaFinal = String.format("%s%d", 
+            cadenaFinal = String.format("%s%d\n", 
                     cadenaFinal,i);
         }
         
+        /*
+        No se ingresa al primero for ya que el valor de i empieza mayor que 
+        la condicion, en este caso como no cumple dicha condicion no se inicia 
+        el ciclo.
+        */
+        
         for (int i = 1; i < 11; i++) {
-            cadenaFinal = String.format("%s%d", 
+            cadenaFinal = String.format("%s%d\n", 
                     cadenaFinal,i);
         }
         
